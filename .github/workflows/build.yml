@@ -1,0 +1,11 @@
+name: Build Fabric Mod
+Copy path
+on:
+Copy path
+workflow_dispatch: null
+Copy path
+push:1 key
+Copy path
+jobs:
+Copy path
+build:2 keys
